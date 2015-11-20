@@ -1,14 +1,17 @@
-# Os três amigos(UML):
+### Os três amigos(UML)
+* 
 >Booch
 >Jacobson
 >Rumbaugh
 
-## Os quatro:
+### Os quatro:
+* 
 >Ganma
 >Johnson
 >Helm
 >Vlissides
 
-## Arquitetura:
+### Arquitetura:
+* 
 >Bosch
 >Garland
